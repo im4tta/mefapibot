@@ -1,0 +1,36 @@
+{
+  "name": "data-portal-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for real-time data from Cambodia including AQI, weather, exchange rates, and economic indicators",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js",
+    "init-db": "node scripts/init-db.js",
+    "setup-webhook": "node scripts/setup-webhook.js",
+    "docker:build": "docker build -t data-portal-bot .",
+    "docker:run": "cd docker && ./run-docker.bat",
+    "docker:stop": "cd docker && ./stop-docker.bat"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "aqi",
+    "cambodia",
+    "air-quality"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "colors": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "pg": "^8.16.3",
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

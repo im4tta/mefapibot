@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+.DS_Store
+*.log
+.vercel
+.vscode
+tests/
+scripts/deploy-*
+docs/
+docker/
+README.md
